@@ -1,0 +1,19 @@
+{
+  "manifest_version": 3,
+  "name": "Kick Bot",
+  "version": "1.0.0",
+  "description": "Suite de automatización con Hot Reload, Telemetría y Panic Mode.",
+  "permissions": ["activeTab", "scripting", "storage", "tabs"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"]
+    }
+  ]
+}
